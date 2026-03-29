@@ -1,0 +1,10 @@
+path: C:\Users\vuthi\Desktop\New folder\out1
+train: C:\Users\vuthi\Desktop\New folder\out1\train
+val: C:\Users\vuthi\Desktop\New folder\out1\val
+names:
+  0: dau_net
+  1: dau_phan_chieu
+  2: dau_mo
+  3: dau_sieu_mo
+
+

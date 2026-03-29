@@ -1,0 +1,5 @@
+path: C:\Users\vuthi\Desktop\test_tool\dmmmmmmmm\common\common\detect_obj\auto_obj_labels_out_yolo
+train: C:\Users\vuthi\Desktop\test_tool\dmmmmmmmm\common\common\detect_obj\auto_obj_labels_out_yolo\train
+val: C:\Users\vuthi\Desktop\test_tool\dmmmmmmmm\common\common\detect_obj\auto_obj_labels_out_yolo\val
+names:
+  0: oil
